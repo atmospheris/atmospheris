@@ -18,14 +18,14 @@ module Atmospheris
         "30-summer" => { latitude: 30,  season: :summer, layers_key: :"rows-30-s" },
         "45-winter" => { latitude: 45,  season: :winter, layers_key: :"rows-45-w" },
         "45-summer" => { latitude: 45,  season: :summer, layers_key: :"rows-45-s" },
-        "60-winter" => { latitude: 60,  season: :winter, layers_key: :"rows-60-w" },
-        "60-summer" => { latitude: 60,  season: :summer, layers_key: :"rows-60-s" },
-        "60-warm" => { latitude: 60,  season: :winter, layers_key: :"rows-60-warm" },
-        "60-cold" => { latitude: 60,  season: :winter, layers_key: :"rows-60-cold" },
-        "80-winter" => { latitude: 80,  season: :winter, layers_key: :"rows-80-w" },
-        "80-summer" => { latitude: 80,  season: :summer, layers_key: :"rows-80-s" },
-        "80-warm" => { latitude: 80,  season: :winter, layers_key: :"rows-80-warm" },
-        "80-cold" => { latitude: 80,  season: :winter, layers_key: :"rows-80-cold" }
+        "60-winter" => { latitude: 60, season: :winter, layers_key: :"rows-60-w" },
+        "60-summer" => { latitude: 60, season: :summer, layers_key: :"rows-60-s" },
+        "60-warm" => { latitude: 60, season: :winter, layers_key: :"rows-60-warm" },
+        "60-cold" => { latitude: 60, season: :winter, layers_key: :"rows-60-cold" },
+        "80-winter" => { latitude: 80, season: :winter, layers_key: :"rows-80-w" },
+        "80-summer" => { latitude: 80, season: :summer, layers_key: :"rows-80-s" },
+        "80-warm" => { latitude: 80, season: :winter, layers_key: :"rows-80-warm" },
+        "80-cold" => { latitude: 80, season: :winter, layers_key: :"rows-80-cold" }
       }.freeze
 
       # Surface conditions from ISO 5878 Table 2.
